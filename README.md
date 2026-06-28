@@ -33,7 +33,7 @@ otp_auth/
 ```bash
 cd otp_auth
 python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements.txt   # or you can use uv "uv sync"
 cp .env.example .env          # SECRET_KEY را عوض کن
 # Redis باید بالا باشد:
 docker run -d -p 6379:6379 redis:7-alpine
